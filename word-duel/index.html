@@ -43,6 +43,8 @@
       productVersion: "1.0",
       // Màn rất nét (điện thoại 3x) vẽ tối đa 2x để giữ 60 khung/giây
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2),
+      // Bộ của tôi lưu ở persistentDataPath: tự đẩy vào IndexedDB, tải lại trang vẫn còn
+      autoSyncPersistentDataPath: true,
       showBanner: function (msg, type) {
         if (type === "error") {
           var e = document.getElementById("error");
